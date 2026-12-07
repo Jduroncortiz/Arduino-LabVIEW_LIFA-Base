@@ -1,0 +1,17 @@
+# Arduino / compiler outputs
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.map
+*.sym
+*.o
+*.d
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
